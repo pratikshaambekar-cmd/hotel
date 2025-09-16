@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seaside Hotel</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f0f4f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background-color: #023e8a;
+      display: flex;
+      justify-content: center;
+      padding: 12px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #90e0ef;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: white;
+      padding: 30px 25px;
+      border-radius: 10px;
+      margin-bottom: 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      margin-bottom: 20px;
+      color: #0077b6;
+      border-bottom: 3px solid #00b4d8;
+      padding-bottom: 8px;
+      width: fit-content;
+    }
+
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .room-card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: box-shadow 0.3s ease;
+      background-color: #fff;
+    }
+
+    .room-card:hover {
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .room-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .room-card .room-info {
+      padding: 15px;
+    }
+
+    .room-card h3 {
+      margin-bottom: 10px;
+      color: #023e8a;
+    }
+
+    .room-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    footer {
+      background-color: #023e8a;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive Nav */
+    @media(max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Seaside Hotel</h1>
+    <p>Your perfect getaway by the sea</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>Seaside Hotel offers breathtaking ocean views, comfortable rooms, and friendly service. Located just steps from the beach, it's your perfect vacation spot to relax and recharge.</p>
+    </section>
+
+    <section id="rooms">
+      <h2>Our Rooms</h2>
+      <div class="rooms-grid">
+        <div class="room-card">
+          <img src="https://images.unsplash.com/photo-1501117716987-c8e002c7dadd?auto=format&fit=crop&w=800&q=80" alt="Standard Room" />
+          <div class="room-info">
+            <h3>Standard Room</h3>
+            <p>Cozy room with queen bed, free Wi-Fi, and a city view.</p>
+          </div>
+        </div>
+        <div class="room-card">
+          <img src="https://images.unsplash.com/photo-1560448204-53c5c2c22e8e?auto=format&fit=crop&w=800&q=80" alt="Deluxe Room" />
+          <div class="room-info">
+            <h3>Deluxe Room</h3>
+            <p>Spacious room with king bed, balcony, and sea view.</p>
+          </div>
+        </div>
+        <div class="room-card">
+          <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80" alt="Suite" />
+          <div class="room-info">
+            <h3>Executive Suite</h3>
+            <p>Luxury suite with living area, kitchenette, and oceanfront balcony.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p><strong>Address:</strong> 456 Beachside Blvd, Oceanview City</p>
+      <p><strong>Phone:</strong> +1 (800) 555-1234</p>
+      <p><strong>Email:</strong> contact@seasidehotel.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Seaside Hotel. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
